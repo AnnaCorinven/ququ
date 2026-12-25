@@ -263,3 +263,20 @@ uv sync  # 会自动下载 Python 3.11
 ## 📄 许可证
 
 本项目采用 [Apache License 2.0](LICENSE) 许可证。
+
+## API Reference
+
+Full API documentation is available at:
+
+- **Production**: https://ququ.example.com/api/docs
+- **Local dev**: `http://localhost:8080/v3/api-docs`
+
+### Quick Examples
+```bash
+# Get items
+curl -H 'Authorization: Bearer $TOKEN' https://ququ.example.com/api/v1/items
+
+# Create item
+curl -X POST -H 'Content-Type: application/json' \
+  -d '{"name":"test"}' https://ququ.example.com/api/v1/items
+```
